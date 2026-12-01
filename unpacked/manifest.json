@@ -1,0 +1,30 @@
+{
+  "model": "X100T",
+  "slug": "x100t",
+  "processor": "Unknown",
+  "file": "FPUPDATE.DAT",
+  "version": "1.17",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "8c84b29e3b9b4b7385653e66c7027707995826ddf29a7e80232302de60f3dd3d",
+  "streams": [
+    {
+      "file": "stream_00_0x16025c.bin",
+      "offsetHex": "0x16025c",
+      "wordBits": 32,
+      "baseHex": "0x8a0400",
+      "entryHex": "0x9413dc",
+      "gzName": "stream_00_0x16025c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x32025c.bin",
+      "offsetHex": "0x32025c",
+      "wordBits": 32,
+      "baseHex": "0xf52b00",
+      "entryHex": "0x10c1f08",
+      "gzName": "stream_01_0x32025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
